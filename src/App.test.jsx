@@ -3,7 +3,7 @@ import App from './App'
 
 test('renders the heading', () => {
   render(<App />)
-  expect(screen.getByText('CI/CD Demo App')).toBeInTheDocument()
+  expect(screen.getByText('WRONG TEXT')).toBeInTheDocument()
 })
 
 test('shows name and roll number', () => {
